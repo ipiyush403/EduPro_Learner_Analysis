@@ -1,0 +1,469 @@
+{
+  "audit": {
+    "users_rows": 3000,
+    "courses_rows": 60,
+    "transactions_rows": 10000,
+    "teachers_rows": 60,
+    "merged_rows": 10000,
+    "users_nulls": 0,
+    "courses_nulls": 0,
+    "transactions_nulls": 0,
+    "users_pk_unique": true,
+    "courses_pk_unique": true,
+    "transactions_pk_unique": true,
+    "duplicate_transactions": 0,
+    "orphan_user_tx": 0,
+    "orphan_course_tx": 0,
+    "orphan_teacher_tx": 0,
+    "inactive_users": 0,
+    "zero_enrollment_courses": 0,
+    "repeat_user_course_pairs": 0,
+    "date_min": "2025-01-01",
+    "date_max": "2025-12-30",
+    "age_min": 15,
+    "age_max": 35,
+    "age_mean": 24.97,
+    "age_median": 25.0,
+    "age_std": 6.05,
+    "course_level_label_mismatches": [
+      {
+        "CourseID": "CR00004",
+        "CourseName": "Advanced Python",
+        "CourseLevel": "Beginner"
+      },
+      {
+        "CourseID": "CR00006",
+        "CourseName": "Graphic Design Basics",
+        "CourseLevel": "Advanced"
+      },
+      {
+        "CourseID": "CR00053",
+        "CourseName": "React for Beginners",
+        "CourseLevel": "Advanced"
+      }
+    ]
+  },
+  "kpis": {
+    "total_enrollments": 10000,
+    "unique_learners": 3000,
+    "unique_courses": 60,
+    "avg_courses_per_learner": 3.33,
+    "female_enrollments": 5078,
+    "male_enrollments": 4922,
+    "female_share_pct": 50.78,
+    "male_share_pct": 49.22,
+    "female_to_male_ratio": 1.032,
+    "top_age_group": "26\u201335",
+    "top_age_enrollments": 4799,
+    "top_category": "Data Science",
+    "top_category_share_pct": 9.16,
+    "top_level": "Beginner",
+    "top_level_share_pct": 35.73,
+    "free_course_share_pct": 64.03
+  },
+  "concentration": {
+    "gini": 0.546,
+    "top_10pct_share": 42.34,
+    "top_20pct_share": 66.52,
+    "single_course_pct": 54.0,
+    "power_learners_5plus_pct": 15.13,
+    "max_enrollments_user": 16,
+    "median_enrollments_user": 1.0
+  },
+  "chi_square_tests": [
+    {
+      "row": "AgeGroup",
+      "col": "CourseCategory",
+      "chi2": 18.013,
+      "p_value": 0.7052,
+      "dof": 22,
+      "cramers_v": 0.03,
+      "significant_at_0_05": false
+    },
+    {
+      "row": "AgeGroup",
+      "col": "CourseLevel",
+      "chi2": 3.133,
+      "p_value": 0.5358,
+      "dof": 4,
+      "cramers_v": 0.0125,
+      "significant_at_0_05": false
+    },
+    {
+      "row": "AgeGroup",
+      "col": "CourseType",
+      "chi2": 4.004,
+      "p_value": 0.135,
+      "dof": 2,
+      "cramers_v": 0.02,
+      "significant_at_0_05": false
+    },
+    {
+      "row": "Gender",
+      "col": "CourseCategory",
+      "chi2": 8.774,
+      "p_value": 0.6427,
+      "dof": 11,
+      "cramers_v": 0.0296,
+      "significant_at_0_05": false
+    },
+    {
+      "row": "Gender",
+      "col": "CourseLevel",
+      "chi2": 0.198,
+      "p_value": 0.9058,
+      "dof": 2,
+      "cramers_v": 0.0044,
+      "significant_at_0_05": false
+    },
+    {
+      "row": "Gender",
+      "col": "CourseType",
+      "chi2": 0.142,
+      "p_value": 0.7058,
+      "dof": 1,
+      "cramers_v": 0.0038,
+      "significant_at_0_05": false
+    },
+    {
+      "row": "CourseLevel",
+      "col": "CourseType",
+      "chi2": 93.19,
+      "p_value": 0.0,
+      "dof": 2,
+      "cramers_v": 0.0965,
+      "significant_at_0_05": true
+    }
+  ],
+  "mann_whitney_gender_enrollments": {
+    "statistic": 1148924.0,
+    "p_value": 0.2653,
+    "female_mean": 3.341,
+    "male_mean": 3.326
+  },
+  "kruskal_age_enrollments": {
+    "statistic": 1.007,
+    "p_value": 0.6043
+  },
+  "age_summary": [
+    {
+      "AgeGroup": "<18",
+      "UniqueLearners": 433,
+      "Enrollments": 1469,
+      "LearnerSharePct": 14.43,
+      "EnrollmentSharePct": 14.69,
+      "AvgCoursesPerLearner": 3.39
+    },
+    {
+      "AgeGroup": "18\u201325",
+      "UniqueLearners": 1121,
+      "Enrollments": 3732,
+      "LearnerSharePct": 37.37,
+      "EnrollmentSharePct": 37.32,
+      "AvgCoursesPerLearner": 3.33
+    },
+    {
+      "AgeGroup": "26\u201335",
+      "UniqueLearners": 1446,
+      "Enrollments": 4799,
+      "LearnerSharePct": 48.2,
+      "EnrollmentSharePct": 47.99,
+      "AvgCoursesPerLearner": 3.32
+    },
+    {
+      "AgeGroup": "36\u201345",
+      "UniqueLearners": 0,
+      "Enrollments": 0,
+      "LearnerSharePct": 0.0,
+      "EnrollmentSharePct": 0.0,
+      "AvgCoursesPerLearner": 0.0
+    },
+    {
+      "AgeGroup": "45+",
+      "UniqueLearners": 0,
+      "Enrollments": 0,
+      "LearnerSharePct": 0.0,
+      "EnrollmentSharePct": 0.0,
+      "AvgCoursesPerLearner": 0.0
+    }
+  ],
+  "fine_age_summary": [
+    {
+      "FineAgeGroup": "15\u201317",
+      "UniqueLearners": 433,
+      "Enrollments": 1469,
+      "AvgCoursesPerLearner": 3.39
+    },
+    {
+      "FineAgeGroup": "18\u201321",
+      "UniqueLearners": 569,
+      "Enrollments": 1857,
+      "AvgCoursesPerLearner": 3.26
+    },
+    {
+      "FineAgeGroup": "22\u201325",
+      "UniqueLearners": 552,
+      "Enrollments": 1875,
+      "AvgCoursesPerLearner": 3.4
+    },
+    {
+      "FineAgeGroup": "26\u201330",
+      "UniqueLearners": 737,
+      "Enrollments": 2416,
+      "AvgCoursesPerLearner": 3.28
+    },
+    {
+      "FineAgeGroup": "31\u201335",
+      "UniqueLearners": 709,
+      "Enrollments": 2383,
+      "AvgCoursesPerLearner": 3.36
+    }
+  ],
+  "gender_summary": [
+    {
+      "Gender": "Female",
+      "UniqueLearners": 1520,
+      "Enrollments": 5078,
+      "LearnerSharePct": 50.67,
+      "EnrollmentSharePct": 50.78,
+      "AvgCoursesPerLearner": 3.34
+    },
+    {
+      "Gender": "Male",
+      "UniqueLearners": 1480,
+      "Enrollments": 4922,
+      "LearnerSharePct": 49.33,
+      "EnrollmentSharePct": 49.22,
+      "AvgCoursesPerLearner": 3.33
+    }
+  ],
+  "level_summary": [
+    {
+      "CourseLevel": "Beginner",
+      "Courses": 21,
+      "Enrollments": 3573,
+      "EnrollmentSharePct": 35.73,
+      "AvgPerCourse": 170.1
+    },
+    {
+      "CourseLevel": "Intermediate",
+      "Courses": 18,
+      "Enrollments": 2952,
+      "EnrollmentSharePct": 29.52,
+      "AvgPerCourse": 164.0
+    },
+    {
+      "CourseLevel": "Advanced",
+      "Courses": 21,
+      "Enrollments": 3475,
+      "EnrollmentSharePct": 34.75,
+      "AvgPerCourse": 165.5
+    }
+  ],
+  "type_summary": [
+    {
+      "CourseType": "Free",
+      "Courses": 38,
+      "Enrollments": 6403,
+      "EnrollmentSharePct": 64.03,
+      "AvgPerCourse": 168.5
+    },
+    {
+      "CourseType": "Paid",
+      "Courses": 22,
+      "Enrollments": 3597,
+      "EnrollmentSharePct": 35.97,
+      "AvgPerCourse": 163.5
+    }
+  ],
+  "category_popularity": [
+    {
+      "CourseCategory": "Data Science",
+      "Courses": 5,
+      "Enrollments": 916,
+      "EnrollmentSharePct": 9.16,
+      "AvgPerCourse": 183.2,
+      "PopularityIndex": 109.9
+    },
+    {
+      "CourseCategory": "Finance",
+      "Courses": 5,
+      "Enrollments": 864,
+      "EnrollmentSharePct": 8.64,
+      "AvgPerCourse": 172.8,
+      "PopularityIndex": 103.7
+    },
+    {
+      "CourseCategory": "Web Development",
+      "Courses": 5,
+      "Enrollments": 844,
+      "EnrollmentSharePct": 8.44,
+      "AvgPerCourse": 168.8,
+      "PopularityIndex": 101.3
+    },
+    {
+      "CourseCategory": "Business",
+      "Courses": 5,
+      "Enrollments": 833,
+      "EnrollmentSharePct": 8.33,
+      "AvgPerCourse": 166.6,
+      "PopularityIndex": 100.0
+    },
+    {
+      "CourseCategory": "Project Management",
+      "Courses": 5,
+      "Enrollments": 829,
+      "EnrollmentSharePct": 8.29,
+      "AvgPerCourse": 165.8,
+      "PopularityIndex": 99.5
+    },
+    {
+      "CourseCategory": "Artificial Intelligence",
+      "Courses": 5,
+      "Enrollments": 829,
+      "EnrollmentSharePct": 8.29,
+      "AvgPerCourse": 165.8,
+      "PopularityIndex": 99.5
+    },
+    {
+      "CourseCategory": "Design",
+      "Courses": 5,
+      "Enrollments": 827,
+      "EnrollmentSharePct": 8.27,
+      "AvgPerCourse": 165.4,
+      "PopularityIndex": 99.2
+    },
+    {
+      "CourseCategory": "Cybersecurity",
+      "Courses": 5,
+      "Enrollments": 819,
+      "EnrollmentSharePct": 8.19,
+      "AvgPerCourse": 163.8,
+      "PopularityIndex": 98.3
+    },
+    {
+      "CourseCategory": "Machine Learning",
+      "Courses": 5,
+      "Enrollments": 819,
+      "EnrollmentSharePct": 8.19,
+      "AvgPerCourse": 163.8,
+      "PopularityIndex": 98.3
+    },
+    {
+      "CourseCategory": "Digital Marketing",
+      "Courses": 5,
+      "Enrollments": 808,
+      "EnrollmentSharePct": 8.08,
+      "AvgPerCourse": 161.6,
+      "PopularityIndex": 97.0
+    },
+    {
+      "CourseCategory": "Programming",
+      "Courses": 5,
+      "Enrollments": 806,
+      "EnrollmentSharePct": 8.06,
+      "AvgPerCourse": 161.2,
+      "PopularityIndex": 96.7
+    },
+    {
+      "CourseCategory": "Marketing",
+      "Courses": 5,
+      "Enrollments": 806,
+      "EnrollmentSharePct": 8.06,
+      "AvgPerCourse": 161.2,
+      "PopularityIndex": 96.7
+    }
+  ],
+  "top_5_courses": [
+    {
+      "CourseID": "CR00021",
+      "CourseName": "Data Analysis with Python",
+      "CourseCategory": "Data Science",
+      "CourseType": "Free",
+      "CourseLevel": "Intermediate",
+      "Enrollments": 196
+    },
+    {
+      "CourseID": "CR00058",
+      "CourseName": "Social Media Strategy",
+      "CourseCategory": "Digital Marketing",
+      "CourseType": "Free",
+      "CourseLevel": "Beginner",
+      "Enrollments": 194
+    },
+    {
+      "CourseID": "CR00025",
+      "CourseName": "Statistical Analysis",
+      "CourseCategory": "Data Science",
+      "CourseType": "Paid",
+      "CourseLevel": "Beginner",
+      "Enrollments": 192
+    },
+    {
+      "CourseID": "CR00048",
+      "CourseName": "AI Ethics",
+      "CourseCategory": "Artificial Intelligence",
+      "CourseType": "Free",
+      "CourseLevel": "Beginner",
+      "Enrollments": 186
+    },
+    {
+      "CourseID": "CR00023",
+      "CourseName": "Machine Learning Fundamentals",
+      "CourseCategory": "Data Science",
+      "CourseType": "Free",
+      "CourseLevel": "Intermediate",
+      "Enrollments": 185
+    }
+  ],
+  "bottom_5_courses": [
+    {
+      "CourseID": "CR00046",
+      "CourseName": "AI for Beginners",
+      "CourseCategory": "Artificial Intelligence",
+      "CourseType": "Paid",
+      "CourseLevel": "Beginner",
+      "Enrollments": 140
+    },
+    {
+      "CourseID": "CR00057",
+      "CourseName": "SEO for E-commerce",
+      "CourseCategory": "Digital Marketing",
+      "CourseType": "Paid",
+      "CourseLevel": "Advanced",
+      "Enrollments": 140
+    },
+    {
+      "CourseID": "CR00056",
+      "CourseName": "Google Ads Mastery",
+      "CourseCategory": "Digital Marketing",
+      "CourseType": "Paid",
+      "CourseLevel": "Advanced",
+      "Enrollments": 148
+    },
+    {
+      "CourseID": "CR00002",
+      "CourseName": "Java Programming",
+      "CourseCategory": "Programming",
+      "CourseType": "Free",
+      "CourseLevel": "Intermediate",
+      "Enrollments": 149
+    },
+    {
+      "CourseID": "CR00034",
+      "CourseName": "Data Encryption",
+      "CourseCategory": "Cybersecurity",
+      "CourseType": "Paid",
+      "CourseLevel": "Intermediate",
+      "Enrollments": 150
+    }
+  ],
+  "monthly_min": {
+    "Month": "2025-10",
+    "Enrollments": 762
+  },
+  "monthly_max": {
+    "Month": "2025-06",
+    "Enrollments": 899
+  }
+}
